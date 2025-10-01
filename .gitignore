@@ -1,0 +1,7 @@
+# Power BI artifacts
+*.pbix
+*.pbit
+
+# OS/Editor
+.DS_Store
+.vscode/
